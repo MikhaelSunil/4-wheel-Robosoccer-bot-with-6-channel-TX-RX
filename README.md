@@ -4,7 +4,6 @@
 The RoboSoccer bot is a remote-controlled robot designed for soccer-style gameplay. Built in Tinkercad to plan both the structure and electronics, this project aimed to develop a bot that moves quickly, interacts with a soccer ball, and responds in real time to commands. Originally a hobby project, the bot’s design leaves room for future enhancements in gameplay control and agility.
 
 ## Technical Specifications
-
 ### Motors and Mobility System
 - **Motor Type**: 600 RPM brushed DC motors.
 - **Configuration**: Four-wheel drive setup for balanced power and control.
